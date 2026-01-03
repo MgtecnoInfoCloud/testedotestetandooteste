@@ -1,0 +1,5 @@
+replicaCount: 2
+image:
+  repository: mgsantos89/testedotestetandooteste
+  pullPolicy: IfNotPresent
+  tag: testedotestetandooteste-dev-latest
